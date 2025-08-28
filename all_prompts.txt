@@ -172,9 +172,9 @@ Mandelbrot nave as a cathedral rose window, stained glass iterations spiraling i
 
 ---
 
-### 030-bronze-verdigris-opaline-fixed-point-reliquary-altar
+### 030-mirror-room-of-fixed-points
 
-Macro still-life of a fixed-point reliquary: a palm-sized bronze altar housing an opaline glass portal that contains a physically scaled miniature of the reliquary itself, seen between two facing half-silvered opaline mirrors to create a calm, infinite regress. The bronze frame is simple yet sacral, with quiet Y-shaped internal struts and soft verdigris in the recesses; edges are lightly kissed with goldleaf. The reliquary sits centered on a polished obsidian slab veined with faint opal fire. Lighting is cathedral side-light from high left, rim highlights tracing bronze contours, a gentle inner glow within the portal, and faint volumetric dust motes in the beam. Inside the recursion, the miniature reliquary repeats and dwindles toward a single luminous point at exact center—a visual fixed point. A thin breath-like mist spiral loops through the portal and back around the frame, understated and translucent. Background is deep indigo-black with generous negative space and soft studio falloff; shallow depth-of-field keeps the reliquary crisp and the backdrop velvety. Palette: Copper–Verdigris with Obsidian–Opal accents; goldleaf restrained. Subtle opaline caustics play on the glass, supporting the sense of recursion. No readable text, labels, or figures; no camera reflections—one centered, tangible hero subject, serene and renderable.
+A small marble room with four facing mirrors; a single lantern is placed and moved until its infinite corridor aligns perfectly to pass through itself. When it settles, the reflections stop drifting: the scene finds a fixed point. Dust motes hang like stars; faint chalk on the floor suggests a function’s graph touching the diagonal. Quiet, exact, numinous.
 
 ---
 
@@ -256,422 +256,368 @@ A minimal temple-laboratory in white stone and brushed metal. At its center, a p
 
 ---
 
-### 044-mirror-alcove-with-symbols-of-self
-
-An intimate alcove at night: a wooden vanity with an antique standing mirror. A lone figure sits before it, seen from behind, shoulders relaxed. The mirror shows a fading succession of reflections dissolving into mist, a gentle strange loop. On the table, small symbolic keepsakes: a feather, a compass, a green glass droplet, a laurel ring, a cracked porcelain mask, and a tiny candle with a trembling flame casting long shadows—values, admiration, envy, fear made tangible. Warm candlelight meets cool moonlight from a window, painting soft gradients across worn wood. Velvet curtain, dust motes, breath-fog on glass where a fingertip once traced a circle. Shallow depth of field, poetic realism, no text, no watermark.
-
----
-
-### 045-garden-of-light-vines-and-crystal-altar
+### 044-garden-of-light-vines-and-crystal-altar
 
 A night garden where technology blooms: arching trellises of clear glass vines weave above a stone path, their translucent veins carrying streams of light like fireflies in formation—visible bandwidth flowing. At the center, a low altar of stacked crystalline slabs, each one etched with branching patterns that echo smaller within, a humble fractal shrine. Dew beads sparkle, a moth with opaline wings rests on a glowing tendril, and tiny chimes shaped like nodes sway in a breeze, ringing softly. Indigo sky, silver stars, bioluminescent blues and golds, gentle fog near the ground. Tranquil, sacred, and precise; wide-angle, symmetrical framing, ultra-detailed textures; no text, no watermark.
 
 ---
 
-### 046-candlelit-strange-loop-music-reliquary
+### 045-candlelit-strange-loop-music-reliquary
 
 Inside a candlelit choir alcove, a carved walnut lectern holds an open illuminated music folio. The gilded initial on the page curls like a lambda; within it, a tiny painting of this very alcove repeats the scene once. A thin border of little serpents biting their tails encircles the page. Behind the stand, a polished obsidian mirror faintly echoes the book and candles. A small baroque violin rests with its bow; a quill, an hourglass, and a wax seal sit on the ledge. Beeswax candles and hanging brass lamps cast warm light; incense smoke rises in a gentle loop. Stone ribs and a pointed arch frame the nook. Opaline highlights on gold leaf, abalone inlay glinting; dust motes in the glow. No legible text. Soft, reverent, high detail, shallow depth of field.
 
 ---
 
-### 047-fiber-vines-in-hyperbolic-night-garden
-
-A moonlit cloister garden becomes a sanctuary of signals. Arches support cascades of slender fiber‑optic vines that pour down like water, flowing into a central basin. At the basin’s heart, a stack of clear prisms takes one bright beam and fans it into many colored threads that run along the vines. Two polished bronze serpents encircle the basin, each biting its tail, forming a quiet guardian ring. Beds of succulents radiate in repeating rosette patterns of gradually changing scale around a mirrored pool, dew catching rainbow specks. Soft mist at ground level, starry sky above; cool blues and iridescent accents; stone columns and moss. The scene feels like a cathedral for bandwidth—orderly, generous, and alive. No text, no figures; crisp, long‑exposure glow.
-
----
-
-### 048-terminal-garden-in-the-lambda-cathedral
-
-At blue hour inside a vaulted hall that feels like a cathedral of computation: dark basalt floors, warm oak benches, and brushed‑aluminum ribs. Slender arches woven from fiber‑optic bundles rise overhead, their cyan pulses traveling like breath. Center frame: a low altar of polished obsidian with a subtle recursive inlay; on it rests a shallow bowl of mercury‑like liquid acting as a calm mirror. Encircling the bowl, a thin copper ouroboros is etched as a circuit trace. From the altar radiate clear glass pipes and copper rails like an organ: tiny teal and amber beads glide through them, splitting and merging at clean fork and join nodes—tangible combinators and mobile processes. Some pipe segments glide along magnetic tracks and re‑dock elsewhere, suggesting channels that move; brass sockets pair and unpair like interaction rules. A few rails loop back into the same node, hinting at fixed points and looping logic. Suspended in the nave, transparent panes behave like quiet terminals: soft monochrome panes with faint, illegible code‑like glyphs, connected by real glass pipes that “pipe” the glowing beads between panels, plus minimal play/pause/check icons for command execution and user interaction—no readable text. A handful of panes are veiled with translucent scrims, implying consent and privacy. Bordering the aisle, a hyperbolic garden of pale succulents and moss forms rippling lace‑like beds, dotted with tiny LED votives. Under each arch, micro‑lamps tick in gentle binary rhythm; volumetric rays mix warm amber candlelight with cool cyan fiber‑light, with lavender edge glints on the mirror bowl. In the air, small cursor‑like arrows and punctuation shapes drift like fireflies, hinting at language and questioning. Materials are tactile—glass, copper, oak, basalt, brass—with micro‑scratches and dust motes visible in the light. Cinematic, serene, central perspective, 50mm lens, high detail, gentle haze; mathematics and computer science rendered as a quiet devotion, lovingly oriented toward truth.
-
----
-
-### 049-cathedral-greenhouse-of-algebraic-schemes
-
-Symmetric, wide-angle view down the nave of a twilight cathedral-greenhouse library. Soaring Gothic arches in aged stone and wrought iron, warm golden-hour beams with soft mist. Stained glass windows show simple conic curves and polynomial rosettes in opaline colors. At center, a low stone altar becomes a potting bench: a small bronze serpent biting its tail encircles a polished silver sphere; two slender mirrors face each other with a single candle between them, reflections receding to infinity. From a delicate brass fountain shaped like a branching tree, dozens of hair-thin fiber-optic filaments carry soft streams of colored light speckled with tiny glyph-like sparks into a ring of white porcelain bowls; each bowl wears a frosted lid with a subtle keyhole shape and a gentle inner glow. A brass balance scale beside them glows faintly, weighing light. Along the aisles, terracotta planters hold crocheted coral and fern-like forms curling in gentle hyperbolic ruffles, dewdrops catching light. Railings are draped with a hand-stitched patchwork quilt of many fabrics—linen, velvet, denim—overlapping patches with visible seams and tiny brass ring pins, evoking local pieces glued into a whole. Tall chalkboards lean against pillars with a few large, clean white equations: x^2 + y^2 = 1; xy = 0; y^2 = x^3 − x. Chalk dust motes sparkle in the rays. Shelves of apothecary jars are packed with folded paper slips; some glass clear, some frosted for privacy, each jar tied with a different colored ribbon for personalization. Between columns hang thin silk banners with subtle circuit-like embroidery, translucent and gently backlit, suggesting spirit as operating system. The floor is a mosaic of earthen tiles arranged like garden plots and narrow channels; tiny pulses of light flow through the channels toward each planter, hinting at a global increase in information bandwidth. No people. Cinematic, photorealistic, ultra-detailed materials (stone, brass, porcelain, glass, moss, fabric), centered composition, 35mm wide-angle, soft depth of field, volumetric god rays, fine dust, rich natural palette of moss green, weathered stone, brass gold, opaline white, deep indigo.
-
----
-
-### 050-vienna-study-altar-learning-wisdom
-
-Quiet, altar-like study in warm oak, lit by late-afternoon Vienna light through a simple Secession-style stained-glass arch window in amber and cobalt. At the center, a small round obsidian mirror framed by a silver serpent biting its tail, set behind a single beeswax candle; the flame reflects in the mirror at the same spot, a calm fixed point. To the left, a green slate resting on the desk shows a chalk drawing: one smooth white curve crossing a horizontal line once, clean and simple, no words. To the right, a clear prism turns one pale blue beam into many fine luminous threads that arc toward open blank notebooks and a pair of carved wooden hands used as bookends, passing a folded paper crane between them—gentle guidance, empathy, collaboration. In the foreground, a brass balance holds a feather and a small river stone, poised; beside it, a spiral fern frond unfurls from a clay pot, with a seashell and a simple brass compass on linen. Delicate ribbons of light braid between the notebooks like traveling beads, hinting at growing bandwidth and learning. A faint frosted-glass halo behind the mirror shows subtle concentric rings. Soft dust motes, polished wood reflections. High detail, devotional yet contemporary, uncluttered composition, cinematic soft light, sharp focus, gentle depth-of-field, 50mm lens, no text, no numbers.
-
----
-
-### 051-affine-orchard-basilica-of-schemes
-
-A twilight greenhouse-cathedral nave, symmetrical and serene, where algebraic geometry becomes a living sanctuary. A central aisle leads to a stepped stone altar composed of repeating smaller altars, a quiet fractal. Atop it, a circular ivy wreath encloses a shallow mirror of water; its reflection echoes the arches above into an infinite loop, an organic ouroboros shrine. Flanking the aisle, trellised saplings are trained into tidy rectangular frames. Inside each frame hang overlapping translucent leaf-panels in soft jade and fog-blue, subtly suggesting open covers. Fine etchings in the glass show graceful polynomial curve motifs—parabolas, nodal cubics, lemniscate-like loops—pure geometry without any text. The floor is a mosaic of ceramic tiles with inlaid rings and flowing curve insets. Along the aisle, crystal bell-jars shelter small luminous seed-stones with branching hairline fractures, glowing like spectral blossoms. Planters cradle ruffled succulents with radially pleated rosettes—an understated hyperbolic garden touch. High overhead, opaline oculi and slim brass latticework bathe the space in pearly, volumetric light. Materials: polished limestone, verdigris copper, frosted glass, living moss. Color palette: emerald, ivory, pale gold, teal. Composition: centered, wide-angle 24mm, f/8, sharp micro-detail, soft mist, floating dust motes. Mood: contemplative, math-as-prayer, no text, no literal diagrams, coherent forms.
-
----
-
-### 052-kripke-lantern-arcade
+### 046-kripke-lantern-arcade
 
 Night cloister of stone arcades; from each arch keystone hangs a hand-blown glass lantern; slim brass chains form a directed network of permitted paths between them. Some lanterns glow, and the glow travels along the chains but never backward. On the tiled floor, soft pools of light trace reachable places. Materials: aged limestone, brass, glass. Contemplative mood; moonbeams and incense haze; macro detail on metal links; symmetrical composition.
 
 ---
 
-### 053-logical-induction-spiral-abacus
+### 047-logical-induction-spiral-abacus
 
 A spiral abacus rises like a helical column from a black basalt plinth. Beads of pearl, smoky quartz, and jade brighten as they circle outward, settling from erratic inner rings to stable outer bands. Thin copper rails guide each orbit; tiny brass detents suggest cycles without text. Studio lighting with crisp shadows; shallow depth of field on bead textures; centered composition.
 
 ---
 
-### 054-graph-laplacian-water-harp
+### 048-graph-laplacian-water-harp
 
 A round fountain whose rim carries brass pegs; tensioned silver strings crisscross like an instrument. Gentle jets pluck the strings; ripples couple into standing-wave patterns across the surface. Cyan–verdigris palette; droplets bead on wires; top-down oculus light draws nodal lines as soft shadows. High detail fluids and metal.
 
 ---
 
-### 055-scott-domain-terrace-garden
+### 049-scott-domain-terrace-garden
 
 Stepped stone basins descend in irregular terraces. From each basin, a slim spillway feeds only to lower basins, never upward; water seeks stillness in minimal bowls before flowing onward. Copper markers at the lowest basins; moss and ferns soften the edges. Early morning fog; dew highlights; tranquil shrine mood.
 
 ---
 
-### 056-turing-category-marble-machine
+### 050-turing-category-marble-machine
 
 A marble-run altar of dark walnut and brass. Arrow-shaped chutes compose into larger routes; reversible switches send marbles back into earlier modules to suggest recursion. A polished mirror behind folds the machine into a corridor of self-composition. Studio light; high macro detail on joinery and bearings; crisp motion implied.
 
 ---
 
-### 057-buddhist-breath-bell-garden
+### 051-buddhist-breath-bell-garden
 
 A zen courtyard at dusk. A line of bronze wind bells hangs from a torii; each movement releases a faint ring of mist that expands, overlaps, and dissipates. Koi pond and raked gravel reflect lantern glow; cedar and paper textures; calm, devotional mood; soft volumetric light.
 
 ---
 
-### 058-matroid-mobile-of-balance
+### 052-matroid-mobile-of-balance
 
 A suspended mobile of brass rods and rings over a black marble plinth. Some triples of rings snap into rigid triangular modules (circuits); other combinations swing freely, achieving a graceful global equilibrium. Clean shadows on the wall reveal which sets constrain motion. Quiet gallery lighting.
 
 ---
 
-### 059-attention-schema-crystal-mask
+### 053-attention-schema-crystal-mask
 
 A clear crystal mask rests on a basalt pedestal. Behind it, a weightless halo of fiber-optic threads sweeps a moving spotlight of attention; tiny mirrored facets along the halo catch and relay the glow in a shifting schema. Candlelit chamber with deep blacks; precise speculars; cinematic macro detail.
 
 ---
 
-### 060-split-brain-lantern-twins
+### 054-split-brain-lantern-twins
 
 Two near-identical crystal masks face one another across a black basalt plinth, each lit from within by a soft, different-colored glow. Between them, a thin bundle of fiber-optic threads (the "bridge") connects select regions; some threads are cut, leaving dark, uncommunicating patches. Tiny mirrored markers show tasks crossing vs. failing to cross the divide. Calm chapel light; incense haze; precise macro on fibers and glass edges; symmetrical composition.
 
 ---
 
-### 061-free-energy-aviary-lanterns
+### 055-free-energy-aviary-lanterns
 
 A circular aviary at dusk, glass and bronze. Lantern-birds perch on flexible reeds that sway with a faint, chaotic breeze. Over time, the flock collectively adjusts: perches re-angle, small wind vanes pivot, and the lanterns settle into a configuration that dampens the motion, reducing surprise in the system. Soft amber-blue palette; incense haze; macro detail on reed joints and tiny vane bearings; serene, observational mood.
 
 ---
 
-### 062-constructor-forge-of-possibility
+### 056-constructor-forge-of-possibility
 
 A daylight workshop under a tall skylight. Two stone benches face each other: one marked by a ribbon of copper inlay (possible tasks), the other edged with dark iron (impossible tasks). On the copper bench, modular joints, gears, glass arcs, and timber segments click together cleanly into elegant assemblies; on the iron bench, a few partly-built forms arrest mid-join, clearly unable to meet. Chalk diagrams annotate only geometry, not text. Dust motes; warm wood, cool slate, crisp highlights.
 
 ---
 
-### 063-categorical-cybernetics-orbiter
+### 057-categorical-cybernetics-orbiter
 
 In a dark observatory, a polished bronze armillary holds three nested orbits. On each orbit, small mirrored shuttles glide and exchange tokens at junctions, keeping global balance as they circulate—feedback, composition, and control. A thin ribbon of light traces successful transformations between stages; missed handoffs leave a faint, fading glow. Deep blue-black room, gold brass, crisp speculars.
 
 ---
 
-### 064-logical-uncertainty-hourglass
+### 058-logical-uncertainty-hourglass
 
 An hourglass reliquary with two chambers. In the upper chamber, pearl-like beads labeled only by subtle surface patterns swirl chaotically; in the lower chamber, as beads pass the throat, they settle into concentric orbits on a turntable, brightness indicating stabilized credence. A ring of faint mirrored tabs around the throat reflects cycles of re-evaluation. Obsidian base; candlelight and moonbeam cross-lighting.
 
 ---
 
-### 065-interpretability-shapley-rosary
+### 059-interpretability-shapley-rosary
 
 A brass-and-glass rosary rests on a velvet pad. Each bead is a tiny lens holding a pictogram cue (edge, corner, texture, color), and the chain links carry faint engraved numbers; when light from a crystal butterfly passes through, beads brighten in different degrees, casting a halo with visible contributions. Macro lens aesthetic; warm chapel light; deep shadows.
 
 ---
 
-### 066-identity-fixed-point-mirror-well
+### 060-identity-fixed-point-mirror-well
 
 At the center of a dark stone chamber, a shallow mirror well reflects a single suspended lantern. Around the well, concentric rings of framed mirrors tilt incrementally so that a particular ray path lands back on the lantern itself—a visible fixed point in light. Dust motes and incense haze reveal the returning path; goldleaf accents; contemplative mood.
 
 ---
 
-### 067-scheme-of-drawers
+### 061-scheme-of-drawers
 
 An antique cabinet wall filled with many shallow drawers. Each open drawer shows a local tile—soil pattern, root, and glass overlay—that looks coherent on its own. When neighboring drawers are pushed in flush, their fronts form a continuous mosaic with clean seams: a local-to-global patching made tangible. Warm oak, glass caustics, living green; cathedral oculus light.
 
 ---
 
-### 068-bialgebra-lantern-loom
+### 062-bialgebra-lantern-loom
 
 A loom altar of dark walnut and brass where two processes interleave: on the left, lantern-threads split cleanly into two (coproduct-like), and on the right, two threads join into a brighter single line (product-like). In the center, a polished crystal plaque shows the compatibility pattern as a woven motif. Warm workshop light; macro detail on heddles and shuttles.
 
 ---
 
-### 069-categorical-proof-garden
+### 063-categorical-proof-garden
 
 An outdoor cloister where stone paths (premises) flow through archways (rules) into a central fountain (conclusion). Some paths join; others split; a few loops return elegantly—composition as a walkable proof. Subtle engraved icons on paving stones evoke natural deduction vs. sequent steps without text. Golden hour light; ivy and water sparkle.
 
 ---
 
-### 070-attention-and-agency-compass
+### 064-attention-and-agency-compass
 
 On a basalt plinth, a polished brass compass whose needle is a beam of light sweeping an etched rose. Around it, small mirrored paddles on springs turn towards the light when it dwells, and relax when it moves, forming a visible attention field. A single articulated arm acts when the light holds steady long enough, nudging a glass bead along a track—attention shaping action. Deep blacks, crisp speculars, macro detail.
 
 ---
 
-### 071-adjunction-bridge-of-forms
+### 065-adjunction-bridge-of-forms
 
 Two matching altars face each other across a narrow canal. Above the water, a pair of complementary bridges arc and meet at a polished joint: one broadening forms (left to right), the other tightening them (right to left). Objects carried across—wood blocks, glass bowls—transform smoothly in shape as they traverse and then return restored by the opposite span. Moonlight, ripples, bronze and glass, quiet reciprocity.
 
 ---
 
-### 072-internal-logic-ivy-cloister
+### 066-internal-logic-ivy-cloister
 
 Within a vine-draped cloister, engraved stone tablets line two arcades. On one side, tablets pair naturally—ivy tendrils trace adjunction-like correspondences; on the other, tablet pairs are mirrored by thin bronze frames that realign sentences into equivalent shapes. A central fountain reflects both sides in one image. Soft morning light; mossy stone; gentle symmetry; no text, only form.
 
 ---
 
-### 073-lautman-scheme-of-ideas
+### 067-lautman-scheme-of-ideas
 
 A study lined with glass vitrines. Inside each, a sculptural pair of opposites—smooth/rough, continuous/discrete, rigid/fluid—sit in tension yet harmonize through a third mediating element (a hinge, a filigree, a shared base). A ceiling oculus unifies them in one light pool, hinting at a meta-structure. Walnut, brass, stone, water; contemplative metaphysics made tangible.
 
 ---
 
-### 074-yoneda-display-cabinet
+### 068-yoneda-display-cabinet
 
 A museum cabinet with a single central artifact—an abstract stone form—and a ring of smaller alcoves around it showing how different "visitors" interact with it: gloves of various materials touch, rods measure, mirrors sample; each alcove displays the central form only through its interactions. The middle artifact remains constant. Walnut, linen, glass; oculus light; quiet, precise.
 
 ---
 
-### 075-interpretability-grammar-lattice
+### 069-interpretability-grammar-lattice
 
 An iron lattice stands before a velvet backdrop. In its cells hang tiny glass glyphs for simple visual cues (edge, texture, color patch, curve). A soft breeze stirs them; when a lantern behind casts a complex image through a patterned mask, subsets of glyphs align and glow together, tracing a compositional grammar. Macro detail; shallow DOF; brass fixtures; studio lighting.
 
 ---
 
-### 076-temporal-logic-sundial-court
+### 070-temporal-logic-sundial-court
 
 A courtyard sundial with multiple layered gnomons casting interlocking shadows across engraved rings labeled only with small icons (star, leaf, droplet, flame). As time advances, certain icons are guaranteed to be touched by shadow; others are visited intermittently; a few never receive shadow. Long-exposure mood; warm stone; ivy; precise, legible shadow choreography.
 
 ---
 
-### 077-epistemic-virtue-pendulum
-
-A brass Foucault-like pendulum swings over a mosaic floor of virtues, each tile represented by a pictogram (humility, curiosity, charity, patience). Small adjustable magnets under tiles nudge the path subtly; when tuned well, the pendulum’s precession traces a graceful rosette that touches each virtue in balance. Cathedral light; polished brass; contemplative, moral geometry.
-
----
-
-### 078-language-of-thought-cabinet
+### 071-language-of-thought-cabinet
 
 A wall cabinet with interchangeable brass rails where carved wooden "phrases"—composable shapes—slot into place. By rearranging the rail order, the same pieces form different coherent assemblies that cast distinct silhouettes on a linen screen. A small crystal pointer highlights active sub-assemblies. Walnut, brass, linen, candlelight; quiet cognitive machinery.
 
 ---
 
-### 079-mandelbulb-obsidian-cavern
+### 072-mandelbulb-obsidian-cavern
 
 A vast obsidian cavern carved from a mandelbulb fractal: walls blossom with bulb filigree repeating at multiple scales, overhangs curl like antlers. Soft glass orbs drift along ridges revealing infinite self-similar detail; deep indigo and copper glows; cinematic depth fog; macro crevice texture.
 
 ---
 
-### 080-cantor-dust-nebula
+### 073-cantor-dust-nebula
 
 Deep space vista where the starfield arranges as Cantor dust across nested dark lanes—removed intervals become velvet voids, remaining bands glow with blue-white clusters. Translucent nebula sheets hang in the “kept” segments; faint gravitational-lens arcs stitch the scene; sublime, alien calm.
 
 ---
 
-### 081-inverse-cube-orrery
+### 074-inverse-cube-orrery
 
 A brass orrery altar demonstrating inverse-cube gravity: planets on narrow rails spiral steeply inward unless countered by hidden flywheel couplings; tracks etch tight corkscrews. Energy contours engraved on an obsidian base shimmer in candlelight; precise gears and bearings; devotional mechanics.
 
 ---
 
-### 082-negatively-curved-arcade-geodesics
-
-A cloister arcade whose paving encodes negative curvature: “straight” geodesic threads pulled taut between brass pins arc apart, and a ring of equal tiles meets with angle excess. Moonbeams rake across incised guide-lines; incense haze; marble, brass, and shadow geometry.
-
----
-
-### 083-chladni-lily-pond-spectrum
+### 075-chladni-lily-pond-spectrum
 
 At dawn, a shallow lily pond becomes a spectral plate: hidden transducers sweep frequencies so that ripples lock into standing-wave nodal webs; lily pads and petals gather along nodes like sand. Brass markers show harmonic indices; dew sparkles along antinodes; mist and sunbeams; serene, precise water physics.
 
 ---
 
-### 084-game-of-life-altar-of-gliders
+### 076-game-of-life-altar-of-gliders
 
 A black marble altar etched with a subtle square grid. Tiny pearl lights embedded at some squares pulse in discrete steps; glider-like patterns drift diagonally, collide, and spawn oscillators that ring brass chimes. Long-exposure traces show emergent structure; candlelight, incense haze, crisp macro on inlays.
 
 ---
 
-### 085-sierpinski-koi-garden
+### 077-sierpinski-koi-garden
 
 A tranquil koi garden whose stepping stones are arranged as a Sierpiński triangle: triangular void pools reflect lanterns while remaining stones carry moss and water beads. Overhead, a trellis casts matching self-similar shadows; koi glide through the triangular inlets. Warm wood, stone, water, lantern light.
 
 ---
 
-### 086-hawaiian-earring-lanterns
+### 078-hawaiian-earring-lanterns
 
 A cluster of many bronze ring-lanterns, each smaller than the last, all tangent at a single point on a black marble base. Warm light threads through the rings, creating intricate interlinked caustics on the surface; a faint mist reveals the nested geometry. Macro detail, copper patina, deep shadow.
 
 ---
 
-### 087-menger-sponge-reliquary
+### 079-menger-sponge-reliquary
 
 A glass-and-bronze reliquary built as a Menger sponge: nested cubic hollows reveal infinite porosity. Candlelight passes through cross-shaped perforations, painting recursive light patterns on surrounding stone. Crisp edges, dust motes, opaline glass, devotional quiet.
 
 ---
 
-### 088-space-filling-ink-river
+### 080-space-filling-ink-river
 
 An elevated brass tray with shallow white milk. A dark ink line begins at a corner and, guided by subtle grooves, winds to fill the entire surface as a space-filling curve; thin gold pins at dyadic points glint as the line passes. Time-lapse feeling; macro capillary detail; calm studio light.
 
 ---
 
-### 089-koch-ice-garden-corridor
+### 081-koch-ice-garden-corridor
 
 A winter corridor of frosted glass panels whose edges grow into Koch snowflake filigree. Icicles echo the motif; blue-white light refracts into starry points; footprints in powder snow have crisp triangular serrations. Silent breath mist, crystalline macro detail, luminous stillness.
 
 ---
 
-### 090-hyperbolic-ocean-einstein-waves
+### 082-hyperbolic-ocean-einstein-waves
 
 An alien shoreline where waves tile the beach with a non-repeating aperiodic pattern (Einstein monotile). As swells pass, interference draws quasi-crystalline standing nodes; foam maps geodesics on a negatively curved seabed. Indigo dusk, bioluminescent spray, starfields to the horizon.
 
 ---
 
-### 091-klein-bottle-tidefall
+### 083-klein-bottle-tidefall
 
 A moonlit sea cave. At center, a translucent glass Klein bottle acts as a fountain: a continuous ribbon of water glides along its inside–outside surface and appears to pass through itself without seams. Bioluminescent plankton cling to the flow, tracing the non-orientable path. Basalt floor with tide pools, salt spray, copper fixtures; incense-like sea mist; devotional, otherworldly calm.
 
 ---
 
-### 092-lsystem-cedar-spiral-shrine
+### 084-lsystem-cedar-spiral-shrine
 
 A deep forest glade at dawn. A cedar sapling trained along a spiral trellis grows in an L-system branching rule: each turn produces smaller, self-similar fronds bearing opaline dew beads. Paper lanterns hang at certain derivation steps, marking generations. Mist shafts, moss and bark macro detail, devotional quiet.
 
 ---
 
-### 093-penrose-forest-floor-altar
+### 085-penrose-forest-floor-altar
 
 Forest floor altar paved with Penrose tiles in weathered stone and bronze; fallen leaves settle into the aperiodic stars. A ring of mushrooms follows local matching rules, forming quasi-crystalline arcs. Shafts of light from the canopy; incense smoke thread; macro leaf-vein and lichen detail.
 
 ---
 
-### 094-symmetry-group-coral-cathedral
+### 086-symmetry-group-coral-cathedral
 
 Deep-sea coral cathedral illuminated by submersible lanterns. Reef buttresses grow in wallpaper-group symmetries across adjoining chambers; schools of fish trace group orbits through arches. Bioluminescent algaes mark fundamental domains; turquoise light cones; particulate haze; sacred underwater stillness.
 
 ---
 
-### 095-lsystem-kelp-orchard
+### 087-lsystem-kelp-orchard
 
 An underwater orchard of giant kelp arranged by an L-system: at each node, fronds split with a constant angle and length ratio. Phosphorescent plankton outline the branching; gentle currents sway the pattern in slow phase. Sand ripples, caustic light webs, quiet pelagic depth.
 
 ---
 
-### 096-aleph-starfield-language-forest
+### 088-aleph-starfield-language-forest
 
 Night sky over a forest clearing where the Milky Way condenses into nested language-glyph constellations; each glyph is a tiny grove of mirrored saplings whose branches encode dependency arcs. Fireflies trace attention-like beams between groves. Mist, starlight, macro bark and leaf texture; sacred quiet.
 
 ---
 
-### 097-cantor-reef-and-hawkins-nebula
+### 089-cantor-reef-and-hawkins-nebula
 
 At the shelf edge, a reef forms Cantor-like terraces: bands of living coral alternate with velvet drop-offs of abyssal blue. Above, a purple “Hawkins” nebula mirrors the gaps as luminous voids; plankton drift in the kept bands like stars. Submersible light cones; particulate haze; devotional marine vastness.
 
 ---
 
-### 098-spiral-galaxy-lsystem-cypress
+### 090-spiral-galaxy-lsystem-cypress
 
 On a cliff at night, a grove of cypress trees shaped by coastal wind forms an L-system spiral that echoes the galaxy above. Lanterns hung from branch endpoints mark derivation depth; sea spray and fog catch the light; star trails arc; devotional, wind-sculpted geometry.
 
 ---
 
-### 099-sierpinski-fern-fog-valley
+### 091-sierpinski-fern-fog-valley
 
 At sunrise, a valley of giant ferns grows in a Sierpiński carpet clearing: triangular light wells in the canopy let fog columns descend onto moss altars below. Dew beads on fronds form self-similar constellations. Warm gold and emerald palette; macro spores and veins; hushed reverence.
 
 ---
 
-### 100-menger-ice-cave-cathedral
+### 092-menger-ice-cave-cathedral
 
 Inside a glacial cavern, a cathedral of ice has sublimated into a Menger-like lattice: nested cubic voids glow with trapped blue light. Snow dust hangs in the still air; faint organ-like tones from distant meltwater. Macro crystal facets; breath mist; numinous cold.
 
 ---
 
-### 101-chaotic-double-pendulum-grotto
+### 093-chaotic-double-pendulum-grotto
 
 In a seaside grotto, a bronze double pendulum swings above a thin layer of dark sand dusted on a slate altar. A bioluminescent tip paints strange attractor trails on the rock wall behind; long exposures reveal filamented chaos. Sea spray, torchlight, macro bearings and patina; sacred mechanics.
 
 ---
 
-### 102-language-model-reef-of-thought
+### 094-language-model-reef-of-thought
 
 An abyssal reef whose ridges and polyps resemble transformer stacks; currents carry glowing plankton threads that braid into attention-like patterns between coral heads. Occasional “glider fish” traverse the field, leaving faint wakes that re-route the threads. Midnight blues, particulate haze, devotional techno-nature.
 
 ---
 
-### 103-datalog-terrace-recursion-springs
+### 095-datalog-terrace-recursion-springs
 
-Stepped stone terraces in a forested ravine, each basin overflows into the next; thin bronze plaques name them in tiny script like predicates. Streams split and rejoin as if performing joins; tiny opaline beads ride the currents and settle where a fixed point forms—a calm, mirror-still pool at the bottom. Moss, mist, and soft lanterns tucked in the rockwork. Midnight blues and verdigris, devotional quiet, recursion rendered as water finding its level.
+A forest ravine of stepped stone basins; water spills from bowl to bowl in slow recursion. At several tiers, the flow splits into twin rills that take different routes across the stone and then rejoin a few steps below, their surfaces knitting back together. Threads of glass beads ride the films, braiding at joins, then settling into a mirror-still lower pool. Mossed rock, lanterns set into the ledges, mist held in the cool; deep indigo and verdigris, the sense of thought finding its level.
 
 ---
 
-### 104-homotopy-grove-fundamental-group-lianas
+### 096-homotopy-grove-fundamental-group-lianas
 
 A dim grove where bronze posts mark a basepoint altar. Opaline-glass ribbons trace loops around ancient trunks, and gentle hands (only hinted) tug the ribbons to deform paths without cutting. Above, a canopy of “covering spaces” hangs like a second forest, each leaf mirroring a loop below. Fireflies punctuate the night like generators; a thin mist reveals homotopies as drifting veils. Quiet, reverent, green-gold.
 
 ---
 
-### 105-quotient-topology-lantern-amphitheater
+### 097-quotient-topology-lantern-amphitheater
 
 An amphitheater of dark stone faces a stage set with glowing silk ribbons laid on a rectangle. Lantern bearers lift and glue colored edges together: one pair twists into a Möbius band; another seals into a projective plane. The audience—shadowed statues—watch identifications transform flat patterns into living surfaces. Obsidian floor, opaline seams, quiet awe as gluing maps become geometry.
 
 ---
 
-### 106-hopf-bialgebra-braided-river-delta
-
-A braided river delta at twilight: channels split (comultiplication) and rejoin (multiplication) over black-sand bars. Along the banks, copper braids arch like footbridges, their reflections suggesting an antipode’s mirror. Floating lanterns mark units and counits as small coves where the water eddies. Indigo water, bronze and verdigris accents, a sense of algebra breathing through tide and braid.
-
----
-
-### 107-kripke-constellation-modal-lighthouse
+### 098-kripke-constellation-modal-lighthouse
 
 An archipelago under night skies: each island holds a small obsidian lighthouse with a lettered lantern. Beams arc between islands like accessibility relations, sometimes one-way, sometimes bidirectional. When a bell tolls, certain lights must be on wherever the beam reaches (necessity); elsewhere, a single wink is permitted (possibility). Starfields reflect in still water; quiet modal music.
 
 ---
 
-### 108-logical-induction-market-bazaar
-
-A covered bazaar of probability lanterns; each stall posts odds in chalk, prices drift as whispers pass. Apprentices carry small abacuses, updating beliefs while respecting coherence constraints. A central clock ticks toward proofs; when a theorem rings true, a ripple of lights rebalances the market. Velvet midnight, warm brass, a gentle hum of reasoning under trade.
-
----
-
-### 109-constructor-forge-assembly-theory-atelier
-
-Inside a midnight atelier, artisans (almost abstract) operate repeatable “constructors”: bronze jigs and mirrored clamps that assemble patterned components. On the wall, an opaline abacus tracks assembly steps; objects with higher historical depth glow with layered patinas. Glass tubes carry conserved quantities; a small side altar honors counterfactuals. Gentle smoke, chalky diagrams, devotional industry.
-
----
-
-### 110-internal-logic-greenhouse-of-types
-
-A warm glasshouse of types: planters are objects, trellises are morphisms, and the air is threaded with sheaves like spider-silk. A caretaker gently demonstrates how a statement inside the category blooms as a plant that can only be tended locally. Sun through leaded panes, chalk glyphs on the flagstones, a feeling of logic made horticultural and calm.
-
----
-
-### 111-probability-credence-orchard
-
-An orchard at dusk where each tree bears lantern-fruit with brightness proportional to credence. Paths fork; signposts quote laws of probability in delicate script. Occasionally two branches meet at a small gazebo for conditionalization, where a breeze passes and the lights settle to new balances. Indigo sky, quiet bells, gentle Bayesian calm.
-
----
-
-### 112-satisfiability-lantern-labyrinth
-
-A hedge labyrinth set with lanterns at intersections; each corridor bears brass plaques for variables and clauses. Some lantern pairs cannot both burn; gardeners snip hedges to satisfy constraints until a central fountain lights fully—the satisfying assignment. If impossible, the maze remains dusk-dim, with only partial glows. Verdigris, obsidian gravel, quiet logical tension resolving into peace.
-
----
-
-### 113-probabilistic-graphs-wind-chime-bay
+### 099-probabilistic-graphs-wind-chime-bay
 
 Slender bronze masts over quiet water hold wind-chimes arranged as a directed acyclic graph. Each node’s chime is tuned to the conditional; breeze passing one influences downstream harmonics, while leaves at the roots ring on their own. Thin opaline threads indicate flow, and dusk light paints soft gradients across the bay. A music of dependencies.
+
+---
+
+### 100-hopf-fibration-lantern-sphere
+
+A dusky sphere floats over black water; thin bands of light trace countless tiny circles that interlock without touching, each circle a soft lantern ring riding the surface and the air just above it. As the sphere turns, rings lift away, weave past one another, and settle back, their reflections knitting a second lattice on the pool below. Indigo, opaline glass, devotional quiet; linkedness made serene.
+
+---
+
+### 101-spectral-waterfall-eigen-chimes
+
+A high cliff pours a thin sheet of water into a quiet bay. Hidden transducers whisper frequencies into the rock; along the fall, beads of light lock into discrete standing veils, each veil ringing a different glass chime along the cliff—an eigenmode garden. Moonlight, mist, and brass markers tucked into moss; luminous hush.
+
+---
+
+### 102-penrose-reef-aperiodic-plaza
+
+A shallow plaza under water; paving stones are Penrose rhombi in bronze and pale stone, drifting sea-grass outlining thick/thin kite seams. Bioluminescent algae pick out local stars and suns in the pattern; a slow parallax reveals no repeating patch. Schools of small fish thread along matching rules, turning as if by whispered law. Turquoise dusk, sacred quiet.
+
+---
+
+### 103-braided-cathedral-quantum-threads
+
+Within a dark nave, thin opaline threads hang from the vaults and braid around copper pillars before rejoining near the altar. Certain crossings are guided by small glass hooks; others pass freely, and the pattern records a story in its over/under sequence. Candles breathe; the braid slowly untwists and rebraids, preserving its quiet invariants. Indigo, brass, devotional.
+
+---
+
+### 104-adjunction-bridge-of-forms-ii
+
+Two facing cloisters across a watercourse; small boats ferry shapes from one side to the other, each trip matched by a quiet return carrying a different shape and a stamped seal. Over time, the traffic settles into a rhythm: to send this is to receive that. Lanterns mark units and counits at the piers. Marble, ivy, indigo water; reciprocity made architectural.
 
 ---
