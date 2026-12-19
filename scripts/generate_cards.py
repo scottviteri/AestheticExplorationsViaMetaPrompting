@@ -337,6 +337,11 @@ def generate_for_prompt_dir(item: PromptDirItem, *, allow_additional: bool = Fal
             raise FileNotFoundError(f"Missing prompt.txt (and no usable back.tex) in {prompt_dir}")
 
     front_png_base = prompt_dir / f"front-{tag}.png"
+    # Imported ChatGPT prints already have a finished front. Only call the
+    # legacy API for these folders when another variant is explicitly wanted.
+    imported = prompt_dir / "front-chatgpt.png"
+    if imported.exists() and not allow_additional:
+        front_png_base = imported
 
     should_generate = allow_additional or (not front_png_base.exists())
     front_png = front_png_base
@@ -501,6 +506,9 @@ def cmd_batch_print(args: argparse.Namespace) -> None:
         # Prefer hyphenated tag but accept underscore variant for backward compatibility
         hyphen_tag = _sanitize_tag(OPENAI_TAG)
         front_png = item.path / f"front-{hyphen_tag}.png"
+        imported = item.path / "front-chatgpt.png"
+        if imported.exists():
+            front_png = imported
         if not front_png.exists():
             underscore_tag = _sanitize_tag(OPENAI_TAG.replace("-", "_"))
             alt = item.path / f"front-{underscore_tag}.png"

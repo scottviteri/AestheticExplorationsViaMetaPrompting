@@ -1,0 +1,15 @@
+THE WAY BACK   /   DEVOTIONAL GEOMETRY   /   105-116
+
+Photo lab
+Use the twelve numbered JPEGs in Photos. Choose 4 x 6 inch landscape prints.
+Keep the full image and turn off automatic color enhancement if offered.
+
+Home printing
+Fronts.pdf has one full-bleed picture per 6 x 4 inch page. Choose actual size,
+landscape, and borderless paper with minimal expansion if available. The
+optional Backs.pdf has the same order. Test one card for feed direction first.
+Use paper with a printable reverse. The contact sheet is for browsing.
+
+The original images were generated at 1536 x 1024. All twelve were resampled
+without cropping to 1800 x 1200 at 300 ppi. No additional gamma adjustment.
+Lossless PNGs are in the local repo under prompts/105-* through prompts/116-*.
