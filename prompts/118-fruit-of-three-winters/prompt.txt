@@ -1,0 +1,1 @@
+A pomegranate has three chambers. Inside each chamber are three smaller chambers, and each of these opens on three ruby seeds. Two seeds are close if they have lived a long time in the same room.
