@@ -4,6 +4,55 @@ I exported my conversation history with OpenAI, had gpt-5-nano parse it into the
 
 A working space for generating and curating visual prompts that reflect a mathematical–mystical aesthetic (self-reference, geometry, information flow, “wisdom of nature,” Miyazaki-adjacent calm), plus lightweight analysis of prior conversations to mine themes for future prompts.
 
+## Card guides
+
+Each guide pairs the artwork with an explanation of the idea behind it. For a short version, open any numbered folder from 105 through 128. Each includes the image, a reading of the scene, and a link to the full explanation.
+
+| Collection | Browse | Print at 4 × 6 inches |
+| --- | --- | --- |
+| **[The Third Shore](The-Third-Shore/README.md)** · 117–128 | [Contact sheet](The-Third-Shore/Contact-sheet.jpg) · [Illustrated PDF](The-Third-Shore/Guide.pdf) · [Mathematical plots](The-Third-Shore/Plots/) | [Fronts](The-Third-Shore/Fronts.pdf) · [Backs](The-Third-Shore/Backs.pdf) |
+| **[The Way Back](The-Way-Back/README.md)** · 105–116 | [Contact sheet](The-Way-Back/Contact-sheet.jpg) · [Image prompts](The-Way-Back/Prompts.md) | [Fronts](The-Way-Back/Fronts.pdf) · [Backs](The-Way-Back/Backs.pdf) |
+
+<details>
+<summary>The Third Shore · Explanations by card (117–128)</summary>
+
+| Card | Explanation | Files |
+| --- | --- | --- |
+| 117 · The Third Shore | [Newton’s method and Wada basins](The-Third-Shore/README.md#117--the-third-shore) | [Card folder](prompts/117-the-third-shore/) |
+| 118 · Fruit of Three Winters | [3-adic distance](The-Third-Shore/README.md#118--fruit-of-three-winters) | [Card folder](prompts/118-fruit-of-three-winters/) |
+| 119 · The Same Song | [Isospectral drums](The-Third-Shore/README.md#119--the-same-song) | [Card folder](prompts/119-the-same-song/) |
+| 120 · The Smaller Moons | [Ford circles and the Stern–Brocot tree](The-Third-Shore/README.md#120--the-smaller-moons) | [Card folder](prompts/120-the-smaller-moons/) |
+| 121 · A Fold in the Flock | [The Lévy C curve](The-Third-Shore/README.md#121--a-fold-in-the-flock) | [Card folder](prompts/121-a-fold-in-the-flock/) |
+| 122 · The Unrepeatable Robe | [Penrose tilings](The-Third-Shore/README.md#122--the-unrepeatable-robe) | [Card folder](prompts/122-the-unrepeatable-robe/) |
+| 123 · Winter at the Corners | [The arctic circle theorem](The-Third-Shore/README.md#123--winter-at-the-corners) | [Card folder](prompts/123-winter-at-the-corners/) |
+| 124 · A Star in the Tea | [Elliptic umbilic caustics](The-Third-Shore/README.md#124--a-star-in-the-tea) | [Card folder](prompts/124-a-star-in-the-tea/) |
+| 125 · Two Clocks, One Thread | [Double rotation and torus knots](The-Third-Shore/README.md#125--two-clocks-one-thread) | [Card folder](prompts/125-two-clocks-one-thread/) |
+| 126 · Every Way Home | [Wilson’s algorithm](The-Third-Shore/README.md#126--every-way-home) | [Card folder](prompts/126-every-way-home/) |
+| 127 · Room for Another Joy | [Double Happiness in the Poincaré disk](The-Third-Shore/README.md#127--room-for-another-joy) | [Card folder](prompts/127-room-for-another-joy/) |
+| 128 · The Fifth Root of a Flower | [A plane section of the Fermat quintic](The-Third-Shore/README.md#128--the-fifth-root-of-a-flower) | [Card folder](prompts/128-the-fifth-root-of-a-flower/) |
+
+</details>
+
+<details>
+<summary>The Way Back · Explanations by card (105–116)</summary>
+
+| Card | Explanation | Files |
+| --- | --- | --- |
+| 105 · The Way Back | [Logarithmic spirals](The-Way-Back/README.md#105--the-way-back) | [Card folder](prompts/105-the-way-back/) |
+| 106 · A Single Edge | [The umbilic torus](The-Way-Back/README.md#106--a-single-edge) | [Card folder](prompts/106-a-single-edge/) |
+| 107 · The First Living Row | [Rule 90](The-Way-Back/README.md#107--the-first-living-row) | [Card folder](prompts/107-the-first-living-row/) |
+| 108 · Slow Music | [Moiré patterns and beats](The-Way-Back/README.md#108--slow-music) | [Card folder](prompts/108-slow-music/) |
+| 109 · Who Makes the Mountain | [Figure–ground reversal](The-Way-Back/README.md#109--who-makes-the-mountain) | [Card folder](prompts/109-who-makes-the-mountain/) |
+| 110 · The Other Side of the Star | [Gravitational lensing](The-Way-Back/README.md#110--the-other-side-of-the-star) | [Card folder](prompts/110-the-other-side-of-the-star/) |
+| 111 · Where the Wind Stops | [The hairy ball theorem](The-Way-Back/README.md#111--where-the-wind-stops) | [Card folder](prompts/111-where-the-wind-stops/) |
+| 112 · Two Seas | [The gyroid](The-Way-Back/README.md#112--two-seas) | [Card folder](prompts/112-two-seas/) |
+| 113 · Inside the Plum | [Self-reference](The-Way-Back/README.md#113--inside-the-plum) | [Card folder](prompts/113-inside-the-plum/) |
+| 114 · How Much Falls | [The Cantor set](The-Way-Back/README.md#114--how-much-falls) | [Card folder](prompts/114-how-much-falls/) |
+| 115 · What the Leaves Know | [Visual hierarchy](The-Way-Back/README.md#115--what-the-leaves-know) | [Card folder](prompts/115-what-the-leaves-know/) |
+| 116 · Every Circle Holds the Others | [The Hopf fibration](The-Way-Back/README.md#116--every-circle-holds-the-others) | [Card folder](prompts/116-every-circle-holds-the-others/) |
+
+</details>
+
 ## Repository layout
 
 - `PersonalDocuments/`
@@ -15,7 +64,8 @@ A working space for generating and curating visual prompts that reflect a mathem
     - `interesting_conversations.jsonl`: model/heuristic-selected subset for image-prompt-worthy ideas
   - `aesthetics.md`: legacy aesthetic notes (generator now uses internal guidance and manual vibe names)
 - `prompts/`
-  - One subdirectory per prompt (e.g., `114-julia-set-opaline-glass/`)
+  - One subdirectory per prompt (e.g., `117-the-third-shore/`)
+    - `README.md` pairs the image with a short explanation and a link to the illustrated guide for cards 105–128.
     - `prompt.txt`: source prompt text
     - `prompt_used-generation.txt`: exact system prompt used to produce `prompt.txt`
     - `prompt_used-<tag>.txt`: exact text sent to the image model for that output
@@ -73,9 +123,9 @@ Notes
 Backs include a bottom-right two-line footer:
 "Metaprompt by Scott; Prompt by GPT-5; Image by GPT Image 1\nYutong & Scott's Wedding 8/31/2025"
 
-Retroactively update backs to include the footer and recompile PDFs:
+To add the wedding footer to the original cards, limit the command to cards 1–104. It rewrites the selected backs. Cards 105–128 have their own titles and mathematical notes.
 ```bash
-python3 scripts/generate_cards.py update-backs --start 1 --end 10000
+python3 scripts/generate_cards.py update-backs --start 1 --end 104
 ```
 
 ## Generate fresh prompts (structured Responses API)
